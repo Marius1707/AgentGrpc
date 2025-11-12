@@ -1,0 +1,12 @@
+D:\Projects-PAD\Agent Grpc\Common\bin\Debug\net9.0\Common.deps.json
+D:\Projects-PAD\Agent Grpc\Common\bin\Debug\net9.0\Common.dll
+D:\Projects-PAD\Agent Grpc\Common\bin\Debug\net9.0\Common.pdb
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.AssemblyInfoInputs.cache
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.AssemblyInfo.cs
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.csproj.CoreCompileInputs.cache
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.dll
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\refint\Common.dll
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.pdb
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\ref\Common.dll
+D:\Projects-PAD\Agent Grpc\Common\obj\Debug\net9.0\Common.csproj.AssemblyReference.cache
